@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+	/* Primary Colors */
+	--color-primary: #0F6B4D;
+	--color-primary-foreground: #FFFFFF;
+
+	/* Secondary Colors */
+	--color-secondary: #1E4F8A;
+	--color-secondary-foreground: #FFFFFF;
+
+	/* Accent Colors */
+	--color-accent: #D4A857;
+	--color-accent-foreground: #222222;
+
+	/* Background Colors */
+	--color-background: #FFFFFF;
+	--color-foreground: #222222;
+
+	/* Surface Colors */
+	--color-card: #FFFFFF;
+	--color-card-foreground: #222222;
+	--color-popover: #FFFFFF;
+	--color-popover-foreground: #222222;
+
+	/* Muted Colors */
+	--color-muted: #E8F6F2;
+	--color-muted-foreground: #444444;
+
+	/* Utility Colors */
+	--color-border: #B8B8B8;
+	--color-input: #FFFFFF;
+	--color-ring: #0F6B4D;
+
+	/* Status Colors */
+	--color-success: #4BAF8C;
+	--color-success-foreground: #FFFFFF;
+	--color-warning: #D4A857;
+	--color-warning-foreground: #222222;
+	--color-error: #C53030;
+	--color-error-foreground: #FFFFFF;
+	--color-destructive: #C53030;
+	--color-destructive-foreground: #FFFFFF;
+
+	/* Additional Theme Colors */
+	--color-text-primary: #222222;
+	--color-text-secondary: #444444;
+	--color-surface: #E8F6F2;
+
+	/* Radius */
+	--radius: 0.5rem;
+}
+
+@layer base {
+	* {
+		@apply border-border;
+	}
+
+	body {
+		@apply bg-background text-foreground;
+		font-family: 'Source Sans Pro', sans-serif;
+	}
+
+	h1,
+	h2,
+	h3,
+	h4,
+	h5,
+	h6 {
+		font-family: 'Inter', sans-serif;
+	}
+}
+
+@layer utilities {
+	.font-headline {
+		font-family: 'Inter', sans-serif;
+	}
+
+	.font-body {
+		font-family: 'Source Sans Pro', sans-serif;
+	}
+
+	.font-cta {
+		font-family: 'Inter', sans-serif;
+		font-weight: 600;
+	}
+
+	.font-accent {
+		font-family: 'Crimson Text', serif;
+	}
+
+	.shadow-cta {
+		box-shadow: 0 4px 12px rgba(15, 107, 77, 0.15);
+	}
+
+	.transition-default {
+		transition: all 250ms ease-in-out;
+	}
+}

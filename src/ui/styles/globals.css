@@ -1,0 +1,191 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  /* Primary Colors */
+  --color-primary: #0F6B4D;
+  --color-primary-foreground: #FFFFFF;
+
+  /* Secondary Colors */
+  --color-secondary: #1E4F8A;
+  --color-secondary-foreground: #FFFFFF;
+
+  /* Accent Colors */
+  --color-accent: #D4A857;
+  --color-accent-foreground: #222222;
+
+  /* Background Colors */
+  --color-background: #FFFFFF;
+  --color-foreground: #222222;
+
+  /* Surface Colors */
+  --color-card: #FFFFFF;
+  --color-card-foreground: #222222;
+  --color-popover: #FFFFFF;
+  --color-popover-foreground: #222222;
+
+  /* Muted Colors */
+  --color-muted: #E8F6F2;
+  --color-muted-foreground: #444444;
+
+  /* Utility Colors */
+  --color-border: #B8B8B8;
+  --color-input: #FFFFFF;
+  --color-ring: #0F6B4D;
+
+  /* Status Colors */
+  --color-success: #4BAF8C;
+  --color-success-foreground: #FFFFFF;
+  --color-warning: #D4A857;
+  --color-warning-foreground: #222222;
+  --color-error: #C53030;
+  --color-error-foreground: #FFFFFF;
+  --color-destructive: #C53030;
+  --color-destructive-foreground: #FFFFFF;
+
+  /* Additional Theme Colors */
+  --color-text-primary: #222222;
+  --color-text-secondary: #444444;
+  --color-surface: #E8F6F2;
+
+  /* Radius */
+  --radius: 0.5rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Source Sans Pro', sans-serif;
+  }
+
+  .bg-body-luxe {
+    background-color: var(--color-background);
+    background-image:
+      radial-gradient(circle at 20% 20%, rgba(15, 107, 77, 0.08), transparent 35%),
+      radial-gradient(circle at 78% 12%, rgba(212, 168, 87, 0.10), transparent 32%),
+      radial-gradient(circle at 50% 100%, rgba(30, 79, 138, 0.06), transparent 26%);
+    background-attachment: fixed;
+  }
+
+  .luxe-surface {
+    backdrop-filter: blur(12px);
+    background: color-mix(in srgb, var(--color-background) 82%, white 18%);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+@layer utilities {
+  .font-headline {
+    font-family: 'Inter', sans-serif;
+  }
+
+  .font-body {
+    font-family: 'Source Sans Pro', sans-serif;
+  }
+
+  .font-cta {
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+  }
+
+  .font-accent {
+    font-family: 'Crimson Text', serif;
+  }
+
+  .shadow-cta {
+    box-shadow: 0 4px 12px rgba(15, 107, 77, 0.15);
+  }
+
+  .transition-default {
+    transition: all 250ms ease-in-out;
+  }
+
+  /* Custom Animations */
+  @keyframes fade-in-up {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  @keyframes slide-in-left {
+    from {
+      opacity: 0;
+      transform: translateX(-30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  @keyframes slide-in-right {
+    from {
+      opacity: 0;
+      transform: translateX(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  @keyframes scale-in {
+    from {
+      opacity: 0;
+      transform: scale(0.9);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  .animate-fade-in-up {
+    animation: fade-in-up 0.6s ease-out forwards;
+  }
+
+  .animate-fade-in {
+    animation: fade-in 0.5s ease-out forwards;
+  }
+
+  .animate-slide-in-left {
+    animation: slide-in-left 0.6s ease-out forwards;
+  }
+
+  .animate-slide-in-right {
+    animation: slide-in-right 0.6s ease-out forwards;
+  }
+
+  .animate-scale-in {
+    animation: scale-in 0.5s ease-out forwards;
+  }
+}

@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        /* Primary Colors */
+        --color-primary: #0F6B4D;
+        /* Dundalk Green - CTAs and booking buttons */
+        --color-primary-foreground: #FFFFFF;
+        /* white */
+
+        /* Secondary Colors */
+        --color-secondary: #1E4F8A;
+        /* Cooley Blue - navigation and trust elements */
+        --color-secondary-foreground: #FFFFFF;
+        /* white */
+
+        /* Accent Colors */
+        --color-accent: #D4A857;
+        /* Louth Gold - deals, savings badges, urgency */
+        --color-accent-foreground: #222222;
+        /* Charcoal */
+
+        /* Background Colors */
+        --color-background: #FFFFFF;
+        /* white - clean background */
+        --color-foreground: #222222;
+        /* Charcoal - primary text */
+
+        /* Surface Colors */
+        --color-card: #FFFFFF;
+        /* white */
+        --color-card-foreground: #222222;
+        /* Charcoal */
+        --color-popover: #FFFFFF;
+        /* white */
+        --color-popover-foreground: #222222;
+        /* Charcoal */
+
+        /* Muted Colors */
+        --color-muted: #E8F6F2;
+        /* Mint Tint - section separation */
+        --color-muted-foreground: #444444;
+        /* Slate - supporting text */
+
+        /* Utility Colors */
+        --color-border: #B8B8B8;
+        /* gray-400 - form inputs and card separations */
+        --color-input: #FFFFFF;
+        /* white */
+        --color-ring: #0F6B4D;
+        /* Dundalk Green */
+
+        /* Status Colors */
+        --color-success: #4BAF8C;
+        /* Soft Green - confirmation */
+        --color-success-foreground: #FFFFFF;
+        /* white */
+        --color-warning: #D4A857;
+        /* Louth Gold - scarcity */
+        --color-warning-foreground: #222222;
+        /* Charcoal */
+        --color-error: #C53030;
+        /* red-600 - validation */
+        --color-error-foreground: #FFFFFF;
+        /* white */
+        --color-destructive: #C53030;
+        /* red-600 */
+        --color-destructive-foreground: #FFFFFF;
+        /* white */
+
+        /* Additional Theme Colors */
+        --color-text-primary: #222222;
+        /* Charcoal */
+        --color-text-secondary: #444444;
+        /* Slate */
+        --color-surface: #E8F6F2;
+        /* Mint Tint */
+
+        /* Radius */
+        --radius: 0.5rem;
+    }
+}
+
+@layer base {
+    * {
+        @apply border-border;
+    }
+
+    body {
+        @apply bg-background text-foreground;
+        font-family: 'Source Sans Pro', sans-serif;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+        font-family: 'Inter', sans-serif;
+    }
+}
+
+@layer utilities {
+    .font-headline {
+        font-family: 'Inter', sans-serif;
+    }
+
+    .font-body {
+        font-family: 'Source Sans Pro', sans-serif;
+    }
+
+    .font-cta {
+        font-family: 'Inter', sans-serif;
+        font-weight: 600;
+    }
+
+    .font-accent {
+        font-family: 'Crimson Text', serif;
+    }
+
+    .shadow-cta {
+        box-shadow: 0 4px 12px rgba(15, 107, 77, 0.15);
+    }
+
+    .transition-default {
+        transition: all 250ms ease-in-out;
+    }
+}
